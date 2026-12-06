@@ -20,4 +20,23 @@ jobs:
         with:
           context: .
           push: true
-          tags: registry.hostly.ninja/purity-test/paas-vless-ws:latest
+          tags: registry.hostly.ninja/purity-test/paas-vless-ws:latest, registry.hostly.ninja/purity-test/paas-vless-ws:v2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
