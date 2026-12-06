@@ -39,7 +39,9 @@ class Stream:
 
 
 async def handle(ws):
-    if ws.request.path.split("?")[0] != WS_PATH:
+    seen_path = ws.request.path.split("?")[0]
+    print("ws connection path: " + seen_path, flush=True)
+    if seen_path != WS_PATH and seen_path != "/":
         await ws.close(code=1008)
         return
     stream = Stream(ws)
